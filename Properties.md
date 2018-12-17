@@ -1,5 +1,6 @@
-# Welcome to the management-app wiki!
+Welcome to the management-app wiki!
+This is a technical properties for this project
 
 ## Database
-username: managementapp <br>
-password: managementapp123
+**Username:** managementapp <br>
+**password:** managementapp123
