@@ -1,5 +1,5 @@
 # Welcome to the management-app wiki!
 
 ## Database
-username: managementapp
+username: managementapp <br>
 password: managementapp123
